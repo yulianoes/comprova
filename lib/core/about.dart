@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 const appName = 'Comprova';
 const appVersion = '1.0.0';
 const appAuthor = 'Yuliano Silva';
-const appCopyright = '© 2027 $appAuthor. Todos os direitos reservados.';
+const appCopyright = '© 2027 $appAuthor. Software livre, licença GPL-3.0.';
 
 /// Licenças dos recursos gráficos, mostradas com as dos pacotes.
 void registerAssetLicenses() => LicenseRegistry.addLicense(() async* {

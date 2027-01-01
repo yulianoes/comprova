@@ -1,0 +1,25 @@
+name: Comunicar um erro
+description: Algo não funciona como devia
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Não publiques dados reais:** nada de comprovativos, NIF, PIN ou códigos de recuperação."
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que fizeste e o que aconteceu
+      placeholder: "1. Abri... 2. Toquei em... 3. Apareceu..."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que esperavas
+  - type: input
+    id: aparelho
+    attributes:
+      label: Aparelho e versão do sistema
+      placeholder: iPhone 16, iOS 27
+    validations:
+      required: true

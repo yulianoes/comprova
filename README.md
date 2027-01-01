@@ -69,7 +69,7 @@ No Xcode, em **Runner > Signing & Capabilities**, escolhe a tua equipa e muda o 
 flutter run --release
 ```
 
-Uma conta Apple gratuita chega, mas a app deixa de abrir ao fim de 7 dias e tem de ser instalada outra vez por cima. Não a apagues: os registos vão com ela.
+Com uma conta Apple gratuita, a assinatura dura 7 dias. Depois disso a app não abre até correres `flutter run --release` outra vez, e os registos mantêm-se. **Não apagues a app do iPhone:** isso elimina os registos. Faz antes uma cópia cifrada nas Definições.
 
 No simulador, activa primeiro a biometria no menu **Face ID > Enrolled**. O simulador não impõe o rosto no Keychain, por isso é a própria app que o pede.
 
@@ -104,10 +104,18 @@ Feito com Flutter, Riverpod, go_router e SQLite.
 - Os valores são só em kwanzas.
 - O prazo de pagamento não conta os feriados.
 
-## Autor e direitos
+## Colaborar
+
+O Comprova aceita colaboração. Procuramos sobretudo ajuda para testar no Android e confirmar as regras do IRPS com a lei.
+
+- Lê o [guia de colaboração](CONTRIBUTING.md).
+- [Comunica um erro ou sugere uma melhoria](https://github.com/yulianoes/comprova/issues/new/choose).
+- Para falhas de segurança, segue o [SECURITY.md](SECURITY.md).
+
+## Autor e licença
 
 Criado por **Yuliano Silva** ([@yulianoes](https://github.com/yulianoes)).
 
-© 2027 Yuliano Silva. Todos os direitos reservados. O código está público para consulta; para o usar, copiar ou distribuir, pede autorização ao autor.
+Copyright © 2027 Yuliano Silva. Licença [GPL-3.0](LICENSE): podes usar, estudar e modificar o código. Se distribuíres a app ou uma versão alterada, tens de manter os avisos de autor, indicar o que mudaste e disponibilizar o código sob a mesma licença.
 
 O tipo de letra Archivo (OFL) e os ícones Phosphor (MIT) mantêm as suas licenças, em [`assets/fonts`](assets/fonts).

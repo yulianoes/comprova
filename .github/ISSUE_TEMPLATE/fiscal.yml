@@ -1,0 +1,16 @@
+name: Corrigir informação do IRPS
+description: Um prazo, limite ou regra que está errado ou por confirmar
+body:
+  - type: textarea
+    id: correccao
+    attributes:
+      label: O que está errado e qual é o valor certo
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte
+      description: Lei e artigo, ou ligação da AGT ou do Diário da República
+    validations:
+      required: true
